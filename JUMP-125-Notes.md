@@ -47,3 +47,19 @@ The Downward Piranha Plant spawns in slot $07, so we have to destroy it to free 
 At the end, we double-eat the cape so we have a spare one. Will be useful later.
 
 This level went through many improvements and I spent quite a few days here. There may be a faster sprite slot management strategy than this, but I couldn't find it.
+
+### Efficient Heat System 
+Koopa spawns in #08. Stun it twice to get naked koopas in #07 and #06. 
+We double-tongue #06 and use #07 to damage us. 
+There is a Ball'n'Chain that we DO NOT want to go into either #07 or #06. 
+Cape spin to #07 koopa and kick the shell so it stays alive for the ball'n'chain and fish to spawn. 
+Keep Koopa #09 on screen so the fish does NOT take its slot.
+BALL'N'CHAIN: #04 
+KICKED SHELL: #07
+FISH: #06 
+KOOPA: #09 
+
+Keep fish and koopa on screen at once.
+$151C is used by the ball'n'chain to set its rotation high byte
+PAINFUL!!!!!
+
